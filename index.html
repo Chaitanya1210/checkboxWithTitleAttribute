@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkboxes with Delayed Load</title>
+
+<style>
+body {
+  font-family: Arial;
+  margin: 40px;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Checkboxes with One Delayed Load</h2>
+
+<div class="checkbox-group">
+  <div class="checkbox-item">
+    <input type="checkbox" id="check1" title="Option 1">
+    <label for="check1">Option 1</label>
+  </div>
+  <div class="checkbox-item">
+    <input type="checkbox" id="check2" title="Option 2">
+    <label for="check2">Option 2</label>
+  </div>
+  <div class="checkbox-item">
+    <input type="checkbox" id="check3" title="Option 3">
+    <label for="check3">Option 3</label>
+  </div>
+  <div class="checkbox-item">
+    <input type="checkbox" id="check4" title="Option 4">
+    <label for="check4">Option 4</label>
+  </div>
+
+  <!-- Delayed checkbox -->
+
+  <div class="checkbox-item" id="delayedCheckbox" style="display:none;">
+    <input type="checkbox" id="check5" title="Delayed Option">
+    <label for="check5">Delayed Option</label>
+  </div>
+</div>
+
+<script>
+// Show delayed checkbox after 5 seconds
+setTimeout(() => {
+  document.getElementById('delayedCheckbox').style.display = 'flex';
+}, 5000);
+</script>
+
+</body>
+</html>
